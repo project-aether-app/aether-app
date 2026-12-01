@@ -23,7 +23,7 @@ jobs:
           repository: project-chip/connectedhomeip
           path: matter-sdk
       - name: Install script dependencies
-        uses: awalsh128/cache-apt-pkgs-action@v1
+        uses: awalsh128/cache-apt-pkgs-action@v2
         with:
           packages: python3-lxml
       - name: Download Kotlin formatter
